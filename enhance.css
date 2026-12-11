@@ -131,7 +131,7 @@ h2.h1{font-family:inherit;font-size:4em;color:#fff;text-align:center;width:20%;p
 .kf-lords[open] .kf-lords__panel{animation:kf-lords-in .45s ease both}
 @keyframes kf-lords-in{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
 .kf-lords__group{break-inside:avoid;margin:0 0 1.9em}
-.kf-lords__note{column-span:all;margin:0 0 1.6em;padding:0 0 1em;border-bottom:1px solid rgba(255,255,255,.1);font-family:"Open Sans","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:11px;line-height:1.55;font-weight:300;color:#a9a49b}
+.kf-lords__note{column-span:all;margin:.2em 0 1em;padding:1em 0 0;border-top:1px solid rgba(255,255,255,.1);font-family:"Open Sans","Helvetica Neue",Helvetica,Arial,sans-serif;font-size:11px;line-height:1.55;font-weight:300;color:#a9a49b}
 .kf-lords__note p{margin:0;padding:0}
 .kf-lords__note-h{font-family:Julius Sans One,sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:#bdb8af}
 .kf-lords__note a{color:#c9c4bc;text-decoration:none;border-bottom:1px solid rgba(201,196,188,.45)}
